@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Hôte : 127.0.0.1:3306
--- Généré le : mer. 03 juin 2026 à 05:27
+-- Généré le : mer. 03 juin 2026 à 09:51
 -- Version du serveur : 8.0.31
 -- Version de PHP : 8.0.26
 
@@ -93,7 +93,8 @@ CREATE TABLE IF NOT EXISTS `etudiant` (
 
 INSERT INTO `etudiant` (`Id_User`, `Centre`, `Niveau_Etude`) VALUES
 (1, 'Gbegamey', 'L3'),
-(2, 'Akpakpa', 'L2');
+(2, 'Akpakpa', 'L2'),
+(7, 'porto', 'M1');
 
 -- --------------------------------------------------------
 
@@ -234,7 +235,7 @@ CREATE TABLE IF NOT EXISTS `utilisateur` (
   `Role_User` enum('Etudiant','Professeur','Administrateur') COLLATE utf8mb4_general_ci DEFAULT NULL,
   PRIMARY KEY (`Id_User`),
   UNIQUE KEY `Email_User` (`Email_User`)
-) ENGINE=MyISAM AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=MyISAM AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
 -- Déchargement des données de la table `utilisateur`
@@ -246,7 +247,8 @@ INSERT INTO `utilisateur` (`Id_User`, `Nom_User`, `Prenom_User`, `Email_User`, `
 (3, 'AKANDE', 'Grégoire', 'gregoire@gmail.com', '0148629491', '$2y$10$fvcBX9NvvtOT8tDuakhkSuagHhdGN5SLBFGPB1VQz7rVPZ9OtrO6.', 'Professeur'),
 (4, 'DUPONT', 'Angelo', 'admin@memoirehub.com', NULL, '$2y$10$tYiiMzXnQQRDK2GzhQGrE.1MS3jMUZBPoUHp8fK9lIFQZF4YJru66', 'Administrateur'),
 (5, 'KPADE', 'Nicolas', 'nicolas@gmail.com', '0142649491', '$2y$10$7vyWW.cgVkdR2dXDNojBnOT0A.LPlfMES4TTyckHXIQLV8WmirQzS', 'Professeur'),
-(6, 'GUIDEHOU', 'Marc', 'marc@gmail.com', '0142647891', '$2y$10$ptaP7hJsk7.2ivH/IIbODOcwnclKf84ocItK/8t0WWFa2GCU7Q8m6', 'Professeur');
+(6, 'GUIDEHOU', 'Marc', 'marc@gmail.com', '0142647891', '$2y$10$ptaP7hJsk7.2ivH/IIbODOcwnclKf84ocItK/8t0WWFa2GCU7Q8m6', 'Professeur'),
+(7, 'FOLA', 'Kevin', 'kevin@gmail.com', '0175896248', '$2y$10$sZJAmfSJK.V0VMZ5dWySYOJeqldZTMV6LsKDw1efM9wNb8lTDjWiK', 'Etudiant');
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
