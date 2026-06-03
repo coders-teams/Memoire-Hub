@@ -1,0 +1,242 @@
+:root {
+    --couleur-primaire: #1a2a40; /* Votre bleu nuit */
+    --couleur-accent: #f4d03f;   /* Votre Or */
+    --fond-dash: #f4f6f9;
+    --blanc: #ffffff;
+    --texte-sombre: #333333;
+    --texte-gris: #7f8c8d;
+    --bordure: #e2e8f0;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--fond-dash);
+    color: var(--texte-sombre);
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* --- SIDEBAR --- */
+.dash-sidebar {
+    width: 260px;
+    background-color: var(--couleur-primaire);
+    color: var(--blanc);
+    display: flex;
+    flex-direction: column;
+    padding: 30px 20px;
+}
+
+.dash-sidebar .logo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.dash-sidebar .logo h2 { color: var(--couleur-accent); font-size: 24px; }
+.dash-sidebar .logo span { font-size: 12px; color: var(--texte-gris); }
+
+.dash-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex-grow: 1;
+}
+
+.dash-nav a {
+    color: #a0aec0;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: 0.3s;
+}
+
+.dash-nav a:hover, .dash-nav a.active {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--blanc);
+}
+
+.dash-nav a.active { border-left: 4px solid var(--couleur-accent); }
+
+.dash-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+}
+
+.dash-footer p { font-size: 13px; margin-bottom: 15px; color: #cbd5e0; }
+
+.btn-logout {
+    color: #fc8181;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+/* --- ZONE DE CONTENU --- */
+.dash-content {
+    flex-grow: 1;
+    padding: 40px;
+    overflow-y: auto;
+}
+
+.dash-header { margin-bottom: 30px; }
+.dash-header h1 { font-size: 28px; color: var(--couleur-primaire); margin-bottom: 5px; }
+.dash-header p { color: var(--texte-gris); font-size: 14px; }
+
+/* --- FORMULAIRE STYLE PREMIUM --- */
+.form-section {
+    background: var(--blanc);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.dash-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group.full-width { grid-column: span 2; }
+
+.input-group label {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--couleur-primaire);
+}
+
+.input-group label i { color: var(--couleur-accent); margin-right: 5px; }
+
+.input-group input {
+    padding: 12px;
+    border: 1px solid var(--bordure);
+    border-radius: 8px;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    transition: 0.3s;
+}
+
+.input-group input:focus { border-color: var(--couleur-primaire); }
+
+/* Zone d'upload de fichier moderne */
+.file-drop-zone {
+    position: relative;
+    border: 2px dashed #cbd5e0;
+    border-radius: 8px;
+    padding: 30px;
+    text-align: center;
+    background-color: #f8fafc;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.file-drop-zone:hover { border-color: var(--couleur-primaire); background-color: #f1f5f9; }
+
+.file-drop-zone input[type="file"] {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.drop-zone-text i { font-size: 40px; color: var(--couleur-primaire); margin-bottom: 10px; }
+.drop-zone-text p { font-size: 14px; font-weight: 500; }
+.drop-zone-text span { font-size: 12px; color: var(--texte-gris); }
+
+.btn-submit-dash {
+    grid-column: span 2;
+    background-color: var(--couleur-primaire);
+    color: var(--blanc);
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-submit-dash:hover { background-color: #243b58; box-shadow: 0 4px 12px rgba(26,42,64,0.2); }
+
+/* --- THÈME ÉTUDIANT (Sidebar rafraîchie) --- */
+.dash-sidebar.student-theme {
+    background-color: #1a252f; /* Bleu-gris ardoise plus dynamique */
+    border-right: 3px solid #34495e;
+}
+
+.student-profile {
+    text-align: center;
+    padding-bottom: 25px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    margin-bottom: 25px;
+}
+
+.student-profile .avatar {
+    width: 60px;
+    height: 60px;
+    background-color: #34495e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 10px;
+    font-size: 24px;
+    color: #f1c40f; /* Touche d'or */
+}
+
+.student-profile h3 { font-size: 16px; font-weight: 500; color: #fff; }
+.student-profile span { font-size: 12px; color: #95a5a6; }
+
+/* Textarea style */
+textarea {
+    width: 100%; padding: 12px; border: 1px solid var(--bordure);
+    border-radius: 8px; font-family: 'Poppins', sans-serif; outline: none; resize: vertical;
+}
+textarea:focus { border-color: var(--couleur-primaire); }
+
+/* --- JURY GRID --- */
+.jury-selection-box {
+    background-color: #f8fafc; padding: 20px; border-radius: 8px;
+    border: 1px solid #e2e8f0; margin-top: 10px;
+}
+.jury-selection-box h3 { font-size: 15px; margin-bottom: 15px; color: #1a2a40; }
+.jury-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15px; }
+.jury-grid select { padding: 10px; border-radius: 6px; border: 1px solid #cbd5e0; outline: none; }
+
+/* --- BADGES ZONE D'ÉTAT --- */
+.status-widget {
+    background: #fff; padding: 15px 20px; border-radius: 8px;
+    display: inline-flex; align-items: center; gap: 15px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02); margin-bottom: 25px;
+}
+.badge-status { padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 600; }
+.badge-status.aucun-dépôt { background-color: #e2e8f0; color: #4a5568; }
+.badge-status.en-attente { background-color: #feebc8; color: #c05621; }
+.badge-status.validé { background-color: #c6f6d5; color: #22543d; }
+.badge-status.rejeté { background-color: #fed7d7; color: #9b2c2c; }
+
+/* --- NOTIFICATIONS STYLE --- */
+.badge-red { background: #e74c3c; color: white; padding: 2px 7px; border-radius: 10px; font-size: 11px; margin-left: auto; }
+.notification-box.error {
+    background-color: #fff5f5; border-left: 5px solid #e53e3e;
+    padding: 20px; border-radius: 4px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.notification-title { font-weight: 600; color: #c53030; margin-bottom: 10px; font-size: 15px; }
+.notification-body { color: #4a5568; font-size: 14px; }
+.no-notif { color: #7f8c8d; font-style: italic; }
+.feed-placeholder { text-align: center; padding: 50px; border: 2px dashed #cbd5e0; color: #7f8c8d; border-radius: 8px; }
