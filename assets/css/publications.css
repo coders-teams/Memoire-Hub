@@ -1,0 +1,245 @@
+/* Conteneur principal du flux */
+.feed-container {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8fafc;
+    padding: 20px;
+}
+
+/* Barre de recherche supérieure */
+.search-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.search-bar-form {
+    display: flex;
+    width: 100%;
+    max-width: 650px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 30px;
+    padding: 6px 6px 6px 20px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    align-items: center;
+}
+
+.search-input-group {
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+    gap: 12px;
+}
+
+.search-input-group i {
+    color: #a0aec0;
+    font-size: 16px;
+}
+
+.search-input-group input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+    color: #1e293b;
+}
+
+.btn-search-submit {
+    background-color: #1d63b8;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 25px;
+    font-weight: 500;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.btn-search-submit:hover {
+    background-color: #154b8c;
+}
+
+/* Pilules / Filtres rapides */
+.filter-pills {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.pill-link {
+    background: white;
+    border: 1px solid #e2e8f0;
+    padding: 6px 16px;
+    border-radius: 20px;
+    color: #64748b;
+    text-decoration: none;
+    font-size: 13px;
+    transition: all 0.2s;
+}
+
+.pill-link.active, .pill-link:hover {
+    background: #e0f2fe;
+    color: #0369a1;
+    border-color: #bae6fd;
+}
+
+/* Cartes de statistiques globales */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.stat-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+    border: 1px solid #f1f5f9;
+}
+
+.stat-card h2 {
+    font-size: 28px;
+    color: #1d63b8;
+    margin: 0;
+    font-weight: 600;
+}
+
+.stat-card p {
+    font-size: 13px;
+    color: #64748b;
+    margin: 5px 0 0 0;
+}
+
+/* Grille de publications */
+.section-title-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-title-container h3 {
+    font-size: 16px;
+    color: #1e293b;
+    font-weight: 600;
+    margin: 0;
+}
+
+.publications-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+@media (max-width: 1024px) {
+    .publications-grid, .stats-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+    .publications-grid, .stats-grid { grid-template-columns: 1fr; }
+}
+
+/* Structure de la carte mémoire */
+.memoire-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid #f1f5f9;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 200px;
+    position: relative;
+}
+
+.filiere-tag {
+    align-self: flex-start;
+    background-color: #f0fdf4;
+    color: #16a34a;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+/* Variantes de couleurs de tags selon la filière (optionnel) */
+.filiere-tag.informatique { background-color: #eff6ff; color: #2563eb; }
+.filiere-tag.gestion { background-color: #fef3c7; color: #d97706; }
+.filiere-tag.droit { background-color: #faf5ff; color: #7c3aed; }
+
+.memoire-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1e293b;
+    margin: 0 0 10px 0;
+    line-height: 1.4;
+}
+
+.memoire-meta {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+.memoire-meta p {
+    margin: 3px 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.memoire-meta i {
+    color: #94a3b8;
+    width: 14px;
+}
+
+.card-footer-action {
+    border-top: 1px solid #f1f5f9;
+    padding-top: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.status-badge-validated {
+    background-color: #dcfce7;
+    color: #15803d;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.interaction-buttons {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.like-action-trigger, .comment-action-trigger {
+    background: none;
+    border: none;
+    color: #94a3b8;
+    cursor: pointer;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.like-action-trigger.liked {
+    color: #ef4444;
+}
+
+.like-action-trigger:hover { color: #ef4444; }
+.comment-action-trigger:hover { color: #1d63b8; }
